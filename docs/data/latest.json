@@ -1,49 +1,55 @@
 {
   "schemaVersion": 2,
-  "tradeDate": "2026-12-03",
-  "prevTradeDate": "2026-12-02",
-  "generatedAt": "2026-12-03T22:20:49Z",
+  "tradeDate": "2026-12-04",
+  "prevTradeDate": "2026-12-03",
+  "generatedAt": "2026-12-05T04:45:47Z",
   "dataSource": "yfinance",
   "isDegraded": false,
-  "regime": "DEFENSIVE",
-  "regimeText": "防守阶段（防御端主导）",
+  "regime": "NEUTRAL",
+  "regimeText": "信号分歧（两通道不一致）",
   "crossoverEvent": "NONE",
   "koAlert": {
-    "roc20": -0.99,
+    "roc20": -0.01,
     "isTriggered": false,
     "threshold": 7.0
   },
   "quotes": {
     "QQQ": {
-      "price": 672.16,
-      "changePct": 0.89
+      "price": 654.41,
+      "changePct": -2.64
     },
     "VTV": {
       "price": 225.45,
-      "changePct": 0.14
+      "changePct": 0.0
     },
     "CGDV": {
-      "price": 47.52,
-      "changePct": 0.08
+      "price": 46.68,
+      "changePct": -1.77
     },
     "KO": {
-      "price": 94.85,
-      "changePct": 0.29
+      "price": 95.72,
+      "changePct": 0.92
     }
   },
   "indicators": {
     "vtvPair": {
-      "ratio": 0.3354,
-      "roc20": 0.48,
-      "signal": 2.49
+      "ratio": 0.3445,
+      "roc20": -0.43,
+      "signal": 1.52
     },
     "cgdvPair": {
-      "ratio": 0.0707,
-      "roc20": -1.31,
-      "signal": 0.54
+      "ratio": 0.0713,
+      "roc20": -2.73,
+      "signal": -0.55
     }
   },
   "recentTrend": [
+    {
+      "date": "2026-12-04",
+      "vtvSignal": 1.52,
+      "cgdvSignal": -0.55,
+      "state": "NEUTRAL"
+    },
     {
       "date": "2026-12-03",
       "vtvSignal": 2.49,
@@ -66,12 +72,6 @@
       "date": "2026-11-30",
       "vtvSignal": 6.78,
       "cgdvSignal": 3.76,
-      "state": "DEFENSIVE"
-    },
-    {
-      "date": "2026-11-27",
-      "vtvSignal": 8.79,
-      "cgdvSignal": 5.05,
       "state": "DEFENSIVE"
     }
   ]
