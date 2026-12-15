@@ -1,53 +1,65 @@
 {
   "schemaVersion": 2,
-  "tradeDate": "2026-12-11",
-  "prevTradeDate": "2026-12-10",
-  "generatedAt": "2026-12-11T20:37:02Z",
+  "tradeDate": "2026-12-15",
+  "prevTradeDate": "2026-12-14",
+  "generatedAt": "2026-12-15T17:04:41Z",
   "dataSource": "yfinance",
   "isDegraded": false,
   "regime": "DEFENSIVE",
   "regimeText": "防守阶段（防御端主导）",
   "crossoverEvent": "NONE",
   "koAlert": {
-    "roc20": -3.02,
+    "roc20": -6.21,
     "isTriggered": false,
     "threshold": 7.0
   },
   "quotes": {
     "QQQ": {
-      "price": 640.43,
-      "changePct": 1.24
+      "price": 633.63,
+      "changePct": 0.29
     },
     "VTV": {
-      "price": 218.1,
-      "changePct": -0.21
+      "price": 213.56,
+      "changePct": -0.93
     },
     "CGDV": {
-      "price": 45.92,
-      "changePct": 0.93
+      "price": 45.31,
+      "changePct": -0.32
     },
     "KO": {
-      "price": 94.5,
-      "changePct": -0.71
+      "price": 93.31,
+      "changePct": -0.13
     }
   },
   "indicators": {
     "vtvPair": {
-      "ratio": 0.3406,
-      "roc20": 2.32,
-      "signal": 2.45
+      "ratio": 0.337,
+      "roc20": -1.77,
+      "signal": 0.69
     },
     "cgdvPair": {
-      "ratio": 0.0717,
-      "roc20": 1.23,
-      "signal": 0.56
+      "ratio": 0.0715,
+      "roc20": -0.68,
+      "signal": 0.16
     }
   },
   "recentTrend": [
     {
+      "date": "2026-12-15",
+      "vtvSignal": 0.69,
+      "cgdvSignal": 0.16,
+      "state": "DEFENSIVE"
+    },
+    {
+      "date": "2026-12-14",
+      "vtvSignal": 1.92,
+      "cgdvSignal": 0.58,
+      "state": "DEFENSIVE"
+    },
+    {
       "date": "2026-12-11",
-      "vtvSignal": 2.45,
-      "cgdvSignal": 0.56,
+      "vtvSignal": 2.35,
+      "cgdvSignal": 0.52,
       "state": "DEFENSIVE"
     },
     {
@@ -60,18 +72,6 @@
       "date": "2026-12-09",
       "vtvSignal": 1.92,
       "cgdvSignal": -0.25,
-      "state": "NEUTRAL"
-    },
-    {
-      "date": "2026-12-08",
-      "vtvSignal": 2.06,
-      "cgdvSignal": -0.21,
-      "state": "NEUTRAL"
-    },
-    {
-      "date": "2026-12-07",
-      "vtvSignal": 1.69,
-      "cgdvSignal": -0.55,
       "state": "NEUTRAL"
     }
   ]
