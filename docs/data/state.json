@@ -4,7 +4,7 @@
   "last_signal_cgdv": 0.16,
   "last_regime": "DEFENSIVE",
   "last_trade_date": "2026-12-15",
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "pending_signal_vtv": 0.69,
   "pending_signal_cgdv": 0.16,
   "pending_regime": "DEFENSIVE",

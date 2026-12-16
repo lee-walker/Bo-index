@@ -4,7 +4,7 @@
   "prevTradeDate": "2026-12-14",
   "generatedAt": "2026-12-15T17:04:41Z",
   "dataSource": "yfinance",
-  "isDegraded": false,
+  "isDegraded": true,
   "regime": "DEFENSIVE",
   "regimeText": "防守阶段（防御端主导）",
   "crossoverEvent": "NONE",
@@ -74,5 +74,6 @@
       "cgdvSignal": -0.25,
       "state": "NEUTRAL"
     }
-  ]
+  ],
+  "degradedReason": "数据源返回的最新交易日 2026-12-14 早于上次已处理日 2026-12-15，疑似数据源异常"
 }
