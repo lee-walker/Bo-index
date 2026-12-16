@@ -1,53 +1,59 @@
 {
   "schemaVersion": 2,
-  "tradeDate": "2026-12-15",
-  "prevTradeDate": "2026-12-14",
-  "generatedAt": "2026-12-15T17:04:41Z",
+  "tradeDate": "2026-12-16",
+  "prevTradeDate": "2026-12-15",
+  "generatedAt": "2026-12-16T15:13:05Z",
   "dataSource": "yfinance",
-  "isDegraded": true,
-  "regime": "DEFENSIVE",
-  "regimeText": "防守阶段（防御端主导）",
-  "crossoverEvent": "NONE",
+  "isDegraded": false,
+  "regime": "OFFENSIVE",
+  "regimeText": "进攻阶段（成长端主导）",
+  "crossoverEvent": "CROSS_DOWN",
   "koAlert": {
-    "roc20": -6.21,
+    "roc20": -6.98,
     "isTriggered": false,
     "threshold": 7.0
   },
   "quotes": {
     "QQQ": {
-      "price": 633.63,
-      "changePct": 0.29
+      "price": 634.59,
+      "changePct": 1.29
     },
     "VTV": {
-      "price": 213.56,
-      "changePct": -0.93
+      "price": 212.03,
+      "changePct": -0.21
     },
     "CGDV": {
-      "price": 45.31,
-      "changePct": -0.32
+      "price": 45.01,
+      "changePct": 0.18
     },
     "KO": {
-      "price": 93.31,
-      "changePct": -0.13
+      "price": 91.89,
+      "changePct": -1.54
     }
   },
   "indicators": {
     "vtvPair": {
-      "ratio": 0.337,
-      "roc20": -1.77,
-      "signal": 0.69
+      "ratio": 0.3341,
+      "roc20": -1.96,
+      "signal": -0.06
     },
     "cgdvPair": {
-      "ratio": 0.0715,
-      "roc20": -0.68,
-      "signal": 0.16
+      "ratio": 0.0709,
+      "roc20": -1.05,
+      "signal": -0.18
     }
   },
   "recentTrend": [
     {
+      "date": "2026-12-16",
+      "vtvSignal": -0.06,
+      "cgdvSignal": -0.18,
+      "state": "OFFENSIVE"
+    },
+    {
       "date": "2026-12-15",
-      "vtvSignal": 0.69,
-      "cgdvSignal": 0.16,
+      "vtvSignal": 0.89,
+      "cgdvSignal": 0.26,
       "state": "DEFENSIVE"
     },
     {
@@ -67,13 +73,6 @@
       "vtvSignal": 2.51,
       "cgdvSignal": 0.22,
       "state": "DEFENSIVE"
-    },
-    {
-      "date": "2026-12-09",
-      "vtvSignal": 1.92,
-      "cgdvSignal": -0.25,
-      "state": "NEUTRAL"
     }
-  ],
-  "degradedReason": "数据源返回的最新交易日 2026-12-14 早于上次已处理日 2026-12-15，疑似数据源异常"
+  ]
 }
